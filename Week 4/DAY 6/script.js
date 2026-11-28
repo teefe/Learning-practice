@@ -8,7 +8,6 @@ const student = {
 };
 
 document.querySelector("#Name").textContent = student.Name;
-
 document.querySelector("#course").textContent = student.course;
 document.querySelector("#score").textContent = student.score;
 document.querySelector("#grade").textContent = student.grade;

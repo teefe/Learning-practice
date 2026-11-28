@@ -30,5 +30,11 @@ for (const score in scores)
 console.log(total/scores.length);
 
 const student = {
-    
+    name: "David",
+    age: 21,
+    course: "software engineering",
+    score: 82
 };
+console.log(student.name);
+console.log(student.course);
+console.log(student.score);
