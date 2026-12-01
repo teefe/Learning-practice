@@ -26,3 +26,50 @@ const calculateTotal = (...prices) => {
     return sum;
 };
 console.log(calculateTotal(1000,2000,5000));
+
+//Challenge 5
+const student5 = {
+    name: "David",
+    score:70
+};
+
+const studentcopy = {
+    ...student5,
+    score:85
+};
+console.log(studentcopy);
+
+// STUDY PRACTICE
+const employee = {
+    name5: "Sarah",
+    position:"Software Engineering",
+    salary:4500000,
+    address:{
+        city:"Kampala",
+        country:"Uganda"
+    }
+};
+
+const {
+    name5,
+    position,
+    salary,
+    address: {city, country}
+} = employee;
+
+console.log(`${name} is a ${position} working in ${city} ${country}`);
+
+//REST PARAMETERS IN ARRAYS
+const technologies = [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Node.js"
+];
+const [firstTchnology,secondTechnology,...remaining] = technologies;
+console.log(firstTchnology);
+console.log(secondTechnology);
+console.log(...remaining);
+
+
