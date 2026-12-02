@@ -28,20 +28,20 @@ const calculateTotal = (...prices) => {
 console.log(calculateTotal(1000,2000,5000));
 
 //Challenge 5
-const student5 = {
+const student2 = {
     name: "David",
     score:70
 };
 
 const studentcopy = {
-    ...student5,
+    ...student2,
     score:85
 };
 console.log(studentcopy);
 
 // STUDY PRACTICE
 const employee = {
-    name5: "Sarah",
+    name2: "Sarah",
     position:"Software Engineering",
     salary:4500000,
     address:{
@@ -51,7 +51,7 @@ const employee = {
 };
 
 const {
-    name5,
+    name2,
     position,
     salary,
     address: {city, country}
@@ -71,5 +71,19 @@ const [firstTchnology,secondTechnology,...remaining] = technologies;
 console.log(firstTchnology);
 console.log(secondTechnology);
 console.log(...remaining);
+
+const student3 = {
+    name: "David",
+address: {
+        city: "Kampala"
+    }
+};
+const copy = {
+    ...student3
+};
+console.log(copy);
+console.log(student3);
+
+
 
 
